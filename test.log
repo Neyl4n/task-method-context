@@ -1,0 +1,23 @@
+﻿
+> task-method-context@0.1.0 test
+> jest --watchAll --watchAll=false
+
+node.exe : PASS src/MethodContext.test.ts
+строка:1 знак:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (PASS src/MethodContext.test.ts:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Контекст выполнения
+    Обработчики событий
+      √ При подписке и отписке передаётся одна и та же функция (6 ms)
+      √ При подписке передаётся корректный обработчик (1 ms)
+    Прокидывание аргументов
+      √ first вызывает second с развёрнутыми параметрами (1 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       3 passed, 3 total
+Snapshots:   0 total
+Time:        2.679 s
+Ran all test suites.
